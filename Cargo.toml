@@ -1,0 +1,25 @@
+[package]
+name = "credit-card-type"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Detect a credit card brand (Visa, Mastercard, Amex, ...) from a full or partial number, for type-as-you-go payment UIs. A faithful port of Braintree's credit-card-type npm package. Zero dependencies, no_std."
+documentation = "https://docs.rs/credit-card-type"
+repository = "https://github.com/trananhtung/credit-card-type"
+homepage = "https://github.com/trananhtung/credit-card-type"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["credit-card", "payment", "card", "visa", "mastercard"]
+categories = ["web-programming", "no-std"]
+authors = ["trananhtung"]
+exclude = ["/.github", "/.gitignore"]
+
+[dependencies]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
